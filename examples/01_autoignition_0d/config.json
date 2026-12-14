@@ -1,0 +1,16 @@
+{
+  "temperature_K": 960,
+  "pressure_atm": 1,
+  "equivalence_ratio": 1,
+  "end_time_s": 0.002,
+  "output_intervals": 4000,
+  "observations": 40,
+  "collocation_points": 200,
+  "strategy": "Mixed",
+  "asinh_species": ["H", "O", "OH", "HO2", "H2O2"],
+  "epsilon": 10,
+  "seed": 20261021,
+  "Ea_initial_J_per_kmol": 60000000,
+  "pretrain_steps": 30000,
+  "physics_steps": 30000
+}

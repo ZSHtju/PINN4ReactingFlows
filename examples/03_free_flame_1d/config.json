@@ -1,0 +1,21 @@
+{
+  "flame": {
+    "temperature_K": 300,
+    "pressure_atm": 1,
+    "width_m": 0.02,
+    "equivalence_ratio": 1
+  },
+  "initial_sL_m_s": 0.6,
+  "observations": 60,
+  "noise_fraction": 0,
+  "collocation_points": 200,
+  "strategy": "Mixed",
+  "asinh_species": ["H", "O", "OH", "HO2", "H2O2"],
+  "epsilon": 10,
+  "adaptive_weights": true,
+  "weight_update_period": 1000,
+  "weight_smoothing": 0.95,
+  "seed": 20261016,
+  "pretrain_steps": 30000,
+  "physics_steps": 30000
+}

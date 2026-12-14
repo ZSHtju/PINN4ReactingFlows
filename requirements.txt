@@ -1,0 +1,6 @@
+cantera==3.2.0
+deepxde==1.14.0
+matplotlib==3.10.3
+numpy==2.2.6
+scipy==1.15.3
+torch==2.6.0

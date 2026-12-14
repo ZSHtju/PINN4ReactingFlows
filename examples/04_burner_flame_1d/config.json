@@ -1,0 +1,27 @@
+{
+  "flame": {
+    "temperature_K": 333,
+    "pressure_atm": 1,
+    "width_m": 0.005,
+    "inlet_velocity_m_s": 0.449,
+    "feed_X": {
+      "H2": 0.1333,
+      "O2": 0.0667,
+      "AR": 0.8
+    }
+  },
+  "observed_species": ["H2", "O2", "H2O", "OH"],
+  "measurement_directory": null,
+  "observations": 60,
+  "noise_fraction": 0,
+  "collocation_points": 100,
+  "strategy": "Mixed",
+  "asinh_species": ["H", "O", "OH", "HO2", "H2O2"],
+  "epsilon": 10,
+  "adaptive_weights": true,
+  "weight_update_period": 1000,
+  "weight_smoothing": 0.95,
+  "seed": 20261016,
+  "pretrain_steps": 30000,
+  "physics_steps": 30000
+}
